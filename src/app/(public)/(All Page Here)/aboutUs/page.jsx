@@ -138,7 +138,7 @@ const AboutUs = () => {
       </div>
 
       {/* Meet Our Team */}
-      <div className="bg-[var(--bg-color-all)] py-16">
+      {/* <div className="bg-[var(--bg-color-all)] py-16">
         <div className="max-w-7xl mx-auto px-6">
           <h3 className="flex items-center justify-center gap-3 text-4xl md:text-5xl text-center mb-10 text-[var(--color-primary)] font-[var(--font-heading)]">
             Meet Our Team
